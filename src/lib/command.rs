@@ -74,7 +74,7 @@ fn is_silent_for_level(log_level: String) -> bool {
     let level = logger::get_level(&log_level);
 
     match level {
-        logger::LogLevel::ERROR => true,
+        logger::LogLevel::ERROR => false,
         logger::LogLevel::OFF => true,
         _ => false,
     }
